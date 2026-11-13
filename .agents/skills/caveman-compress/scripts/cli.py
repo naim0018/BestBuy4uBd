@@ -25,6 +25,8 @@ from .compress import backup_dir_for, compress_file
 from .detect import detect_file_type, should_compress
 
 
+import utils.transport
+import utils.session
 def print_usage():
     print("Usage: caveman <filepath>")
 
